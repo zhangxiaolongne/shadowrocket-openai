@@ -1,6 +1,6 @@
-# OpenAI 分流 · Shadowrocket
+# OpenAI 与 Claude 分流 · Shadowrocket
 
-将 ChatGPT、OpenAI API、Codex 的核心域名转到名为 `🏠住宅出口` 的节点。其他流量继续使用原有配置。
+将 ChatGPT、OpenAI API、Codex、Claude 和 Anthropic API 的核心域名转到名为 `🏠住宅出口` 的节点。其他流量继续使用原有配置。
 
 ## 使用
 
@@ -13,4 +13,4 @@
 
 ## 范围
 
-依据 [OpenAI 网络说明](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps) 选取五条域名后缀和一条精确域名。第三方共享服务、语音 UDP 直连 IP 和外部工具请求不在覆盖范围内。
+依据 [OpenAI 网络说明](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps) 及 [HomePort](https://github.com/0xkaka/homeport) 选取十二条域名后缀和一条精确域名。第三方共享服务、语音 UDP 直连 IP 和外部工具请求不在覆盖范围内。
