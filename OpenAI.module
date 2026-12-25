@@ -1,0 +1,10 @@
+#!name=OpenAI
+#!desc=ChatGPT、OpenAI API 与 Codex 核心域名使用 🏠住宅出口
+
+[Rule]
+DOMAIN-SUFFIX,openai.com,🏠住宅出口
+DOMAIN-SUFFIX,chatgpt.com,🏠住宅出口
+DOMAIN-SUFFIX,oaistatic.com,🏠住宅出口
+DOMAIN-SUFFIX,oaiusercontent.com,🏠住宅出口
+DOMAIN-SUFFIX,oaistatsig.com,🏠住宅出口
+DOMAIN,cdn.openaimerge.com,🏠住宅出口
