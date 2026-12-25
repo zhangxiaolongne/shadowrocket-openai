@@ -1,5 +1,5 @@
 #!name=OpenAI
-#!desc=ChatGPT、OpenAI API 与 Codex 核心域名使用 🏠住宅出口
+#!desc=ChatGPT、OpenAI API、Codex、Claude 与 Anthropic API 核心域名使用 🏠住宅出口
 
 [Rule]
 DOMAIN-SUFFIX,openai.com,🏠住宅出口
@@ -8,3 +8,12 @@ DOMAIN-SUFFIX,oaistatic.com,🏠住宅出口
 DOMAIN-SUFFIX,oaiusercontent.com,🏠住宅出口
 DOMAIN-SUFFIX,oaistatsig.com,🏠住宅出口
 DOMAIN,cdn.openaimerge.com,🏠住宅出口
+
+# Claude / Anthropic
+DOMAIN-SUFFIX,claude.ai,🏠住宅出口
+DOMAIN-SUFFIX,claude.com,🏠住宅出口
+DOMAIN-SUFFIX,anthropic.com,🏠住宅出口
+DOMAIN-SUFFIX,claudeusercontent.com,🏠住宅出口
+DOMAIN-SUFFIX,claudemcpcontent.com,🏠住宅出口
+DOMAIN-SUFFIX,claude.app,🏠住宅出口
+DOMAIN-SUFFIX,clau.de,🏠住宅出口
